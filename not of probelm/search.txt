@@ -1,0 +1,31 @@
+What is Binary Search?
+Binary Search is an efficient algorithm used to find the position of a target value within a sorted array. It works by repeatedly dividing the search range in half until the target is found.
+
+Key Characteristics
+✅ Works only on sorted arrays (ascending or descending).
+✅ Has a time complexity of O(log n) — very efficient for large data sets.
+✅ Uses a divide-and-conquer approach.
+
+How Does Binary Search Work?
+Initialize Two Pointers:
+
+left → Start of the array.
+
+right → End of the array.
+
+Find the Middle Element:
+
+mid = Math.floor((left + right) / 2)
+
+Compare nums[mid] with the target:
+
+If nums[mid] === target: Return mid (Target found).
+
+If nums[mid] > target: Search in the left half → right = mid - 1.
+
+If nums[mid] < target: Search in the right half → left = mid + 1.
+
+Repeat steps 2-3 until left exceeds right.
+
+If the loop ends and the target is not found, return -1.
+
